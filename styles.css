@@ -466,3 +466,26 @@ footer .footer-links a:hover{color:var(--gold-bright);border-bottom-color:var(--
 
 /* visually hidden, still read by assistive technology */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+/* ---------- PHONES (360-430px): readable text, 44px tap targets, nothing wider than the screen ---------- */
+@media (max-width:600px){
+  html{-webkit-text-size-adjust:100%;}
+  body{font-size:16px;line-height:1.6;}
+  .wrap,nav{padding-left:20px;padding-right:20px;}
+  .navlinks a{padding:13px 20px;min-height:44px;display:flex;align-items:center;}
+  .nav-toggle{min-width:44px;min-height:44px;margin:-8px;display:flex;align-items:center;justify-content:center;}
+  .nav-cta,.btn,.cf-actions .btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;}
+  .hero-ctas .btn{flex:1 1 100%;text-align:center;}
+  .page-head{padding-top:120px;}
+  .teaser-card p,.terr-item p,.nation-synopsis .ns-item p,.ownership-strip .os-item p,.founder-card p.bio,.founder-card .statement p,
+  .phase .svc span,.work-card p,.cta-band p,.contact p.lead,.contact-item div.val,.cf-check,.cf-fallback,.cf-status,.cf-help,.founder-contact{font-size:16px;}
+  .teaser-card .go,.cf-fallback a,.contact-item a,.founder-contact a,footer a{display:inline-flex;align-items:center;min-height:44px;}
+  footer small{display:block;line-height:1.8;}
+  footer .footer-links{display:flex;flex-wrap:wrap;gap:0 20px;}
+  .contact-form input,.contact-form textarea,.contact-form select{font-size:16px;min-height:44px;}
+  .contact-form input[type=checkbox]{width:24px;height:24px;}
+  .cf-check{min-height:44px;}
+  .map-legend,.map-caption{font-size:14px;}
+  img,svg,video,iframe{max-width:100%;height:auto;}
+  h1,h2,h3,p,a,li,.val{overflow-wrap:anywhere;}
+}
