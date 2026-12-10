@@ -479,7 +479,7 @@ footer .footer-links a:hover{color:var(--gold-bright);border-bottom-color:var(--
   .page-head{padding-top:120px;}
   .teaser-card p,.terr-item p,.nation-synopsis .ns-item p,.ownership-strip .os-item p,.founder-card p.bio,.founder-card .statement p,
   .phase .svc span,.work-card p,.cta-band p,.contact p.lead,.contact-item div.val,.cf-check,.cf-fallback,.cf-status,.cf-help,.founder-contact{font-size:16px;}
-  .teaser-card .go,.cf-fallback a,.contact-item a,.founder-contact a,footer a{display:inline-flex;align-items:center;min-height:44px;}
+  .go,.teaser-card .go,.cf-fallback a,.contact-item a,.founder-contact a,footer a{display:inline-flex;align-items:center;min-height:44px;}
   footer small{display:block;line-height:1.8;}
   footer .footer-links{display:flex;flex-wrap:wrap;gap:0 20px;}
   .contact-form input,.contact-form textarea,.contact-form select{font-size:16px;min-height:44px;}
